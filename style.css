@@ -1,0 +1,23 @@
+.counter{
+  border: solid 2px #333;
+  text-align: center;
+  padding: 20px;
+}
+
+/*
+number
+*/
+.counter-number{
+  font-size: 50px;
+  margin: 0 0 10px;
+}
+/* #js-counter{} */
+
+/*
+button
+*/
+.button{
+  font-size: 16px;
+  padding: 10px 10px;
+}
+/* #js-button{} */
